@@ -1,0 +1,2 @@
+Welcome to the Pong wiki!
+This project is a simple version of the classic pong game, It was made by me while I started learning python, I have made it open-source so that people could actually learn about open-source and also contribute to this project. :)
